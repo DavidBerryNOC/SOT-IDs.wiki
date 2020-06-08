@@ -26,4 +26,10 @@ id;ref;wigos_ref;requested_gtsid
 1118729;4XGRT3B;0-22000-0-4XGRT3B;ZDLP
 ```
 
+More to follow ...
+
+* Metadata available through JCOMMOPS API incomplete whilst SOT TT-Meta finishing mapping to WIGOS metadata standard
+* As a result we still need to map to the database dump based on callsign
+* For future use, whilst doing this we should 
+* In order to merge WIGOS ID with the metadata we need to merge based on call-sign, VOS Class and country 
 
