@@ -4,7 +4,7 @@ The JCOMMOPS API is documentated at:
 
 [https://www.jcommops.org/api/preview/](https://www.jcommops.org/api/preview/)
 
-Using this API the JCOMMOPS metadata database can be queried for opeational records with a matching callsign. For example records for the RRS James Clark Ross (call-sign ZDLP) can be found using the following call:
+Using this API the JCOMMOPS metadata database can be queried for operational records with a matching callsign. For example records for the RRS James Clark Ross (call-sign ZDLP) can be found using the following call:
 
 [http://www.jcommops.org/api/preview/platforms.csv?gtsid=ZDLP&status=operational](http://www.jcommops.org/api/preview/platforms.csv?gtsid=ZDLP&status=operational)
 
